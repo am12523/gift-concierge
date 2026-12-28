@@ -1,0 +1,48 @@
+id,search_term,match,us_score,us_growth_pct,ca_score,ca_growth_pct
+P01,camping lantern,direct,0.9649,60.0,0.6353,150.0
+P02,camping lantern,direct,0.9649,60.0,0.6353,150.0
+P03,headlamp,direct,13.1257,18.5987,12.9817,18.7987
+P04,insulated tumbler,direct,1.6918,41.1765,1.2155,
+P05,camping hammock,direct,0.5307,83.3333,0.3177,
+P06,camping chair,direct,3.3554,-0.4184,3.1725,60.1227
+P07,camping chair,direct,3.3554,-0.4184,3.1725,60.1227
+P08,headlamp,direct,13.1257,18.5987,12.9817,18.7987
+P09,french press,direct,20.5697,42.3415,23.8362,45.5828
+P10,pour over coffee maker,direct,2.0066,32.4324,1.2518,333.3333
+P11,milk frother,direct,7.3331,49.0196,9.9111,85.7143
+P12,coffee grinder,direct,21.9498,81.0811,26.1912,62.8743
+P13,heated mug,direct,0.86,950.0,0.7222,
+P14,cold brew coffee maker,direct,2.0885,82.1429,1.2999,
+P15,coffee maker,direct,100.0,71.4953,100.0,68.8841
+P16,coffee grinder,direct,21.9498,81.0811,26.1912,62.8743
+P17,gaming headset,direct,16.5476,71.5,18.7421,69.5402
+P18,gaming headset,direct,16.5476,71.5,18.7421,69.5402
+P19,controller charging station,related,0.4428,1200.0,0.4447,
+P20,Nintendo Switch case,direct,4.1553,96.7742,4.0025,687.5
+P21,gaming mouse,direct,14.4414,22.5434,19.8856,28.2787
+P22,LED strip lights,direct,5.2515,22.1636,3.2819,63.6364
+P23,weighted blanket,direct,19.1799,109.0235,17.9896,162.4113
+P24,controller charging station,related,0.4428,1200.0,0.4447,
+P25,science kit,related,2.2492,37.0629,1.1985,
+P26,science kit,related,2.2492,37.0629,1.1985,
+P27,LEGO Classic,direct,2.121,42.7481,1.5194,
+P28,LEGO Classic,direct,2.121,42.7481,1.5194,
+P29,science kit,direct,2.2492,37.0629,1.1985,
+P30,coding robot,direct,0.2984,100.0,0.2729,4.5455
+P31,science kit,related,2.2492,37.0629,1.1985,
+P32,kids microscope,direct,0.9301,925.0,0.5227,
+P33,hot air brush,direct,1.2489,30.9524,0.6965,
+P34,body care gift set,direct,0.2157,850.0,0.3166,
+P35,skincare gift set,related,1.0672,615.3846,0.8544,
+P36,lip balm,related,46.0718,39.931,65.4992,28.1908
+P37,heated eye mask,related,0.545,140.0,0.4115,-7.1429
+P38,spa gift set,related,0.4877,1333.3333,0.3051,
+P39,skincare gift set,related,1.0672,615.3846,0.8544,
+P40,massage gun,direct,9.5049,40.8403,10.9671,68.7845
+P41,massage gun,direct,9.5049,40.8403,10.9671,68.7845
+P42,yoga mat,direct,20.507,104.5249,26.7806,75.7362
+P43,yoga mat,related,20.507,104.5249,26.7806,75.7362
+P44,resistance bands,direct,4.7978,3.1707,4.3079,84.6154
+P45,foam roller,direct,10.7072,104.329,10.7816,157.1014
+P46,smart scale,direct,3.1418,2.5926,2.3095,62.3932
+P47,fitness tracker,direct,11.0501,55.9809,9.7456,124.5283

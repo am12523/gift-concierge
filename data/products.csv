@@ -1,0 +1,48 @@
+id,category,name,brand,type,tags,price,rating,reviews,seller,stock,delivery_days,arrives,url
+P01,Camping & Outdoors,"Energizer Vision LED Lantern, 1200 Lumens",Energizer,lantern,camping;outdoors;emergency prep,27.12,4.6,995,Walmart.com,In stock,2,Wed Dec 09,https://www.walmart.com/ip/191465282
+P02,Camping & Outdoors,Lepro Collapsible LED Camping Lantern (4-Pack),Lepro,lantern,camping;outdoors;emergency prep,26.99,4.7,1892,Lepro,In stock,5,Sat Dec 12,https://www.walmart.com/ip/109386156
+P03,Camping & Outdoors,Energizer Vision HD LED Headlamps (2-Pack),Energizer,headlamp,camping;hiking;running,18.56,4.7,585,Walmart.com,In stock,2,Wed Dec 09,https://www.walmart.com/ip/1231437908
+P04,Camping & Outdoors,Simple Modern 30 oz Insulated Trek Tumbler,Simple Modern,drinkware,camping;road trips;everyday,21.78,4.7,10067,Walmart.com,In stock,3,Thu Dec 10,https://www.walmart.com/ip/14522950137
+P05,Camping & Outdoors,Grand Trunk Double Deluxe Hammock,Grand Trunk,hammock,camping;hiking;backyard,44.97,4.8,261,Walmart.com,In stock,6,Sun Dec 13,https://www.walmart.com/ip/746491413
+P06,Camping & Outdoors,GCI Outdoor Comfort Pro Rocker Camp Chair,GCI Outdoor,camp chair,camping;tailgating;backyard,45.0,4.5,2339,Walmart.com,In stock,3,Thu Dec 10,https://www.walmart.com/ip/17995264239
+P07,Camping & Outdoors,GCI Outdoor Freestyle Rocker XL Camp Chair,GCI Outdoor,camp chair,camping;tailgating;backyard,87.72,4.7,6812,Walmart.com,In stock,3,Thu Dec 10,https://www.walmart.com/ip/16328953389
+P08,Camping & Outdoors,"COAST XPH34R Rechargeable Headlamp, 2075 Lumens",Coast,headlamp,camping;hiking;diy,55.23,4.7,448,Walmart.com,In stock,2,Wed Dec 09,https://www.walmart.com/ip/666984248
+P09,Home Coffee Bar,"Bodum Kenya French Press, 17 oz",BODUM,french press,coffee;home barista,13.48,4.6,2755,Walmart.com,In stock,2,Wed Dec 09,https://www.walmart.com/ip/859073825
+P10,Home Coffee Bar,"Bodum Pour-Over Coffee Dripper, 34 oz",BODUM,pour-over,coffee;home barista,22.44,4.5,924,Walmart.com,In stock,3,Thu Dec 10,https://www.walmart.com/ip/749459541
+P11,Home Coffee Bar,Keurig SimpleCafe Rechargeable Milk Frother,Keurig,milk frother,coffee;lattes,14.98,4.6,2938,Walmart.com,In stock,2,Wed Dec 09,https://www.walmart.com/ip/1353084935
+P12,Home Coffee Bar,Hamilton Beach Custom Grind Coffee Grinder,Hamilton Beach,grinder,coffee;home barista,29.96,4.5,2485,Walmart.com,In stock,2,Wed Dec 09,https://www.walmart.com/ip/247410200
+P13,Home Coffee Bar,ionMug Self-Heating Mug with Charging Coaster,ionMug,heated mug,coffee;tea;work from home,39.98,4.3,3545,Walmart.com,In stock,3,Thu Dec 10,https://www.walmart.com/ip/624515878
+P14,Home Coffee Bar,"Takeya Deluxe Cold Brew Coffee Maker, 1 qt",Takeya,cold brew maker,coffee;iced coffee,24.98,4.5,512,Walmart.com,Out of stock,,,https://www.walmart.com/ip/702240792
+P15,Home Coffee Bar,Ninja Pods & Grounds Hot & Iced Coffee Maker,Ninja,coffee maker,coffee;iced coffee,79.99,4.5,2549,Walmart.com,In stock,2,Wed Dec 09,https://www.walmart.com/ip/13162221820
+P16,Home Coffee Bar,KitchenAid Burr Coffee Grinder,KitchenAid,grinder,coffee;home barista,199.99,4.6,1145,Walmart.com,In stock,3,Thu Dec 10,https://www.walmart.com/ip/262127997
+P17,Cozy Gaming,Turtle Beach Recon 70 Wired Gaming Headset,Turtle Beach,headset,gaming;console;pc,39.94,4.3,4839,Walmart.com,In stock,2,Wed Dec 09,https://www.walmart.com/ip/477503960
+P18,Cozy Gaming,Turtle Beach Stealth 600 Gen 3 Wireless Headset,Turtle Beach,headset,gaming;playstation;pc,109.0,4.5,2686,Walmart.com,In stock,2,Wed Dec 09,https://www.walmart.com/ip/5113175395
+P19,Cozy Gaming,PowerA Twin Charging Station for PS5,PowerA,charging station,gaming;playstation,20.37,4.7,1026,Walmart.com,In stock,3,Thu Dec 10,https://www.walmart.com/ip/653979580
+P20,Cozy Gaming,RDS Game Traveler Deluxe Case for Nintendo Switch,RDS,console case,gaming;nintendo switch;travel,18.88,4.8,435,Walmart.com,In stock,3,Thu Dec 10,https://www.walmart.com/ip/183402329
+P21,Cozy Gaming,Razer Basilisk V3 X HyperSpeed Wireless Mouse,Razer,gaming mouse,gaming;pc,49.98,4.5,845,Walmart.com,In stock,2,Wed Dec 09,https://www.walmart.com/ip/5063980692
+P22,Cozy Gaming,Monster 25 ft Smart Sound-Reactive LED Strip,Monster,LED lights,gaming setup;room decor,19.88,4.4,13439,Walmart.com,In stock,2,Wed Dec 09,https://www.walmart.com/ip/5723551257
+P23,Cozy Gaming,Sivio 15 lb Sherpa Weighted Blanket,Sivio,weighted blanket,cozy;sleep;relaxation,44.99,4.6,802,Sivio,In stock,5,Sat Dec 12,https://www.walmart.com/ip/6706152654
+P24,Cozy Gaming,PowerA Duo Charging Station for Xbox,PowerA,charging station,gaming;xbox,27.37,4.6,1074,Walmart.com,In stock,3,Thu Dec 10,https://www.walmart.com/ip/767631207
+P25,Kids STEM,Snap Circuits Jr. SC-100 Electronics Kit,Snap Circuits,circuits kit,stem;electronics;ages 8+,26.99,4.5,271,Walmart.com,Out of stock,,,https://www.walmart.com/ip/11679971974
+P26,Kids STEM,Snap Circuits Classic SC-300 Electronics Kit,Snap Circuits,circuits kit,stem;electronics;ages 8+,74.99,4.7,135,Walmart.com,In stock,3,Thu Dec 10,https://www.walmart.com/ip/11037193
+P27,Kids STEM,LEGO Classic Medium Creative Brick Box 10696,LEGO,building set,stem;building;ages 4+,21.42,4.7,9742,Walmart.com,In stock,2,Wed Dec 09,https://www.walmart.com/ip/41004055
+P28,Kids STEM,LEGO Classic Large Creative Brick Box 10698,LEGO,building set,stem;building;ages 4+,39.97,4.7,3517,Walmart.com,In stock,2,Wed Dec 09,https://www.walmart.com/ip/40996357
+P29,Kids STEM,Thames & Kosmos Mega Cyborg Hand Science Kit,Thames & Kosmos,science kit,stem;engineering;ages 7+,29.97,4.4,1557,Walmart.com,In stock,3,Thu Dec 10,https://www.walmart.com/ip/800218162
+P30,Kids STEM,Learning Resources Botley Coding Robot Kit,Learning Resources,coding robot,stem;coding;ages 5+,74.82,4.6,386,Walmart.com,In stock,3,Thu Dec 10,https://www.walmart.com/ip/839190607
+P31,Kids STEM,National Geographic Glow Crystal Grow Lab,National Geographic,crystal kit,stem;chemistry;ages 8+,14.97,4.6,137,Walmart.com,In stock,2,Wed Dec 09,https://www.walmart.com/ip/665135407
+P32,Kids STEM,Educational Insights GeoSafari Talking Microscope,Educational Insights,microscope,stem;biology;ages 3+,26.49,4.3,316,Walmart.com,In stock,3,Thu Dec 10,https://www.walmart.com/ip/238162093
+P33,Self-Care & Beauty,L'ange Le Volume 2-in-1 Hot Air Brush,L'ange Hair,hair tool,hair care;beauty,49.97,4.7,60216,Walmart.com,In stock,2,Wed Dec 09,https://www.walmart.com/ip/2129019427
+P34,Self-Care & Beauty,Olay Merry and Bright Body Care Gift Pack,Olay,body care set,skincare;self-care,30.0,4.8,8880,Walmart.com,In stock,2,Wed Dec 09,https://www.walmart.com/ip/20150262189
+P35,Self-Care & Beauty,Bubble Skincare 3-Step Hydrating Routine Set,Bubble Skincare,skincare set,skincare;self-care,14.97,4.6,3494,Walmart.com,Out of stock,,,https://www.walmart.com/ip/396887330
+P36,Self-Care & Beauty,Revlon Glimmer Lip Treat Balm + Mask,Revlon,lip care,lip care;beauty,9.97,4.5,1415,Walmart.com,In stock,2,Wed Dec 09,https://www.walmart.com/ip/19198163591
+P37,Self-Care & Beauty,"Miracle Dry Eye Relief Mask, Heat + Massage",Miracle Relief,eye mask,relaxation;self-care;work from home,19.98,4.3,1833,Walmart.com,In stock,3,Thu Dec 10,https://www.walmart.com/ip/7783007042
+P38,Self-Care & Beauty,Body & Earth 8-Piece Spa Bath Gift Set,Body & Earth,bath set,bath;relaxation;self-care,21.54,4.6,2235,"Mao Liu Co., Ltd",In stock,5,Sat Dec 12,https://www.walmart.com/ip/567511642
+P39,Self-Care & Beauty,Buttah Skin 3-Piece Dark Spot Skincare Set,Buttah,skincare set,skincare;beauty,55.25,4.6,4756,Buttah Skin,In stock,5,Sat Dec 12,https://www.walmart.com/ip/762308376
+P40,Fitness & Wellness,FitRx Deep Tissue Massage Gun,FitRx,massage gun,fitness;recovery,44.84,4.4,4159,Walmart.com,In stock,2,Wed Dec 09,https://www.walmart.com/ip/138375256
+P41,Fitness & Wellness,FitRx Mini Pro Massage Gun,FitRx,massage gun,fitness;recovery;travel,39.97,4.6,2801,Walmart.com,In stock,2,Wed Dec 09,https://www.walmart.com/ip/337484095
+P42,Fitness & Wellness,Gaiam Performance 6 mm Yoga Mat,Gaiam,yoga mat,yoga;fitness,24.97,4.5,978,Walmart.com,In stock,2,Wed Dec 09,https://www.walmart.com/ip/1067359995
+P43,Fitness & Wellness,BalanceFrom 1/2 in High-Density Exercise Mat,BalanceFrom,yoga mat,yoga;fitness;pilates,19.47,4.6,2061,Walmart.com,In stock,3,Thu Dec 10,https://www.walmart.com/ip/525003176
+P44,Fitness & Wellness,Gaiam Flat Resistance Band Kit,Gaiam,resistance bands,fitness;strength;physical therapy,13.88,4.5,457,Walmart.com,In stock,2,Wed Dec 09,https://www.walmart.com/ip/998983650
+P45,Fitness & Wellness,ProsourceFit High-Density Foam Roller,Prosourcefit,foam roller,fitness;recovery,22.99,4.8,284,Walmart.com,In stock,3,Thu Dec 10,https://www.walmart.com/ip/51259598
+P46,Fitness & Wellness,iHome Smart 14-in-1 Bluetooth Body Scale,iHome,smart scale,fitness;health tracking,20.97,4.6,7699,Walmart.com,In stock,2,Wed Dec 09,https://www.walmart.com/ip/5197667456
+P47,Fitness & Wellness,Google Fitbit Air Fitness Tracker,Fitbit,fitness tracker,fitness;health tracking;running,99.0,4.3,845,Walmart.com,In stock,2,Wed Dec 09,https://www.walmart.com/ip/19696061843

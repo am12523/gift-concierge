@@ -1,0 +1,1063 @@
+[
+ {
+  "id": "P01",
+  "category": "Camping & Outdoors",
+  "name": "Energizer Vision LED Lantern, 1200 Lumens",
+  "type": "lantern",
+  "tags": [
+   "camping",
+   "outdoors",
+   "emergency prep"
+  ],
+  "price": 27.12,
+  "rating": 4.6,
+  "reviews": 995,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Wed Dec 09",
+  "url": "https://www.walmart.com/ip/191465282",
+  "trend": {
+   "us": 0.9649,
+   "ca": 0.6353,
+   "growth": 60.0
+  }
+ },
+ {
+  "id": "P02",
+  "category": "Camping & Outdoors",
+  "name": "Lepro Collapsible LED Camping Lantern (4-Pack)",
+  "type": "lantern",
+  "tags": [
+   "camping",
+   "outdoors",
+   "emergency prep"
+  ],
+  "price": 26.99,
+  "rating": 4.7,
+  "reviews": 1892,
+  "seller": "Lepro",
+  "inStock": true,
+  "arrives": "Sat Dec 12",
+  "url": "https://www.walmart.com/ip/109386156",
+  "trend": {
+   "us": 0.9649,
+   "ca": 0.6353,
+   "growth": 60.0
+  }
+ },
+ {
+  "id": "P03",
+  "category": "Camping & Outdoors",
+  "name": "Energizer Vision HD LED Headlamps (2-Pack)",
+  "type": "headlamp",
+  "tags": [
+   "camping",
+   "hiking",
+   "running"
+  ],
+  "price": 18.56,
+  "rating": 4.7,
+  "reviews": 585,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Wed Dec 09",
+  "url": "https://www.walmart.com/ip/1231437908",
+  "trend": {
+   "us": 13.1257,
+   "ca": 12.9817,
+   "growth": 18.5987
+  }
+ },
+ {
+  "id": "P04",
+  "category": "Camping & Outdoors",
+  "name": "Simple Modern 30 oz Insulated Trek Tumbler",
+  "type": "drinkware",
+  "tags": [
+   "camping",
+   "road trips",
+   "everyday"
+  ],
+  "price": 21.78,
+  "rating": 4.7,
+  "reviews": 10067,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Thu Dec 10",
+  "url": "https://www.walmart.com/ip/14522950137",
+  "trend": {
+   "us": 1.6918,
+   "ca": 1.2155,
+   "growth": 41.1765
+  }
+ },
+ {
+  "id": "P05",
+  "category": "Camping & Outdoors",
+  "name": "Grand Trunk Double Deluxe Hammock",
+  "type": "hammock",
+  "tags": [
+   "camping",
+   "hiking",
+   "backyard"
+  ],
+  "price": 44.97,
+  "rating": 4.8,
+  "reviews": 261,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Sun Dec 13",
+  "url": "https://www.walmart.com/ip/746491413",
+  "trend": {
+   "us": 0.5307,
+   "ca": 0.3177,
+   "growth": 83.3333
+  }
+ },
+ {
+  "id": "P06",
+  "category": "Camping & Outdoors",
+  "name": "GCI Outdoor Comfort Pro Rocker Camp Chair",
+  "type": "camp chair",
+  "tags": [
+   "camping",
+   "tailgating",
+   "backyard"
+  ],
+  "price": 45.0,
+  "rating": 4.5,
+  "reviews": 2339,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Thu Dec 10",
+  "url": "https://www.walmart.com/ip/17995264239",
+  "trend": {
+   "us": 3.3554,
+   "ca": 3.1725,
+   "growth": -0.4184
+  }
+ },
+ {
+  "id": "P07",
+  "category": "Camping & Outdoors",
+  "name": "GCI Outdoor Freestyle Rocker XL Camp Chair",
+  "type": "camp chair",
+  "tags": [
+   "camping",
+   "tailgating",
+   "backyard"
+  ],
+  "price": 87.72,
+  "rating": 4.7,
+  "reviews": 6812,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Thu Dec 10",
+  "url": "https://www.walmart.com/ip/16328953389",
+  "trend": {
+   "us": 3.3554,
+   "ca": 3.1725,
+   "growth": -0.4184
+  }
+ },
+ {
+  "id": "P08",
+  "category": "Camping & Outdoors",
+  "name": "COAST XPH34R Rechargeable Headlamp, 2075 Lumens",
+  "type": "headlamp",
+  "tags": [
+   "camping",
+   "hiking",
+   "diy"
+  ],
+  "price": 55.23,
+  "rating": 4.7,
+  "reviews": 448,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Wed Dec 09",
+  "url": "https://www.walmart.com/ip/666984248",
+  "trend": {
+   "us": 13.1257,
+   "ca": 12.9817,
+   "growth": 18.5987
+  }
+ },
+ {
+  "id": "P09",
+  "category": "Home Coffee Bar",
+  "name": "Bodum Kenya French Press, 17 oz",
+  "type": "french press",
+  "tags": [
+   "coffee",
+   "home barista"
+  ],
+  "price": 13.48,
+  "rating": 4.6,
+  "reviews": 2755,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Wed Dec 09",
+  "url": "https://www.walmart.com/ip/859073825",
+  "trend": {
+   "us": 20.5697,
+   "ca": 23.8362,
+   "growth": 42.3415
+  }
+ },
+ {
+  "id": "P10",
+  "category": "Home Coffee Bar",
+  "name": "Bodum Pour-Over Coffee Dripper, 34 oz",
+  "type": "pour-over",
+  "tags": [
+   "coffee",
+   "home barista"
+  ],
+  "price": 22.44,
+  "rating": 4.5,
+  "reviews": 924,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Thu Dec 10",
+  "url": "https://www.walmart.com/ip/749459541",
+  "trend": {
+   "us": 2.0066,
+   "ca": 1.2518,
+   "growth": 32.4324
+  }
+ },
+ {
+  "id": "P11",
+  "category": "Home Coffee Bar",
+  "name": "Keurig SimpleCafe Rechargeable Milk Frother",
+  "type": "milk frother",
+  "tags": [
+   "coffee",
+   "lattes"
+  ],
+  "price": 14.98,
+  "rating": 4.6,
+  "reviews": 2938,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Wed Dec 09",
+  "url": "https://www.walmart.com/ip/1353084935",
+  "trend": {
+   "us": 7.3331,
+   "ca": 9.9111,
+   "growth": 49.0196
+  }
+ },
+ {
+  "id": "P12",
+  "category": "Home Coffee Bar",
+  "name": "Hamilton Beach Custom Grind Coffee Grinder",
+  "type": "grinder",
+  "tags": [
+   "coffee",
+   "home barista"
+  ],
+  "price": 29.96,
+  "rating": 4.5,
+  "reviews": 2485,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Wed Dec 09",
+  "url": "https://www.walmart.com/ip/247410200",
+  "trend": {
+   "us": 21.9498,
+   "ca": 26.1912,
+   "growth": 81.0811
+  }
+ },
+ {
+  "id": "P13",
+  "category": "Home Coffee Bar",
+  "name": "ionMug Self-Heating Mug with Charging Coaster",
+  "type": "heated mug",
+  "tags": [
+   "coffee",
+   "tea",
+   "work from home"
+  ],
+  "price": 39.98,
+  "rating": 4.3,
+  "reviews": 3545,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Thu Dec 10",
+  "url": "https://www.walmart.com/ip/624515878",
+  "trend": {
+   "us": 0.86,
+   "ca": 0.7222,
+   "growth": 950.0
+  }
+ },
+ {
+  "id": "P14",
+  "category": "Home Coffee Bar",
+  "name": "Takeya Deluxe Cold Brew Coffee Maker, 1 qt",
+  "type": "cold brew maker",
+  "tags": [
+   "coffee",
+   "iced coffee"
+  ],
+  "price": 24.98,
+  "rating": 4.5,
+  "reviews": 512,
+  "seller": "Walmart.com",
+  "inStock": false,
+  "arrives": "",
+  "url": "https://www.walmart.com/ip/702240792",
+  "trend": {
+   "us": 2.0885,
+   "ca": 1.2999,
+   "growth": 82.1429
+  }
+ },
+ {
+  "id": "P15",
+  "category": "Home Coffee Bar",
+  "name": "Ninja Pods & Grounds Hot & Iced Coffee Maker",
+  "type": "coffee maker",
+  "tags": [
+   "coffee",
+   "iced coffee"
+  ],
+  "price": 79.99,
+  "rating": 4.5,
+  "reviews": 2549,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Wed Dec 09",
+  "url": "https://www.walmart.com/ip/13162221820",
+  "trend": {
+   "us": 100.0,
+   "ca": 100.0,
+   "growth": 71.4953
+  }
+ },
+ {
+  "id": "P16",
+  "category": "Home Coffee Bar",
+  "name": "KitchenAid Burr Coffee Grinder",
+  "type": "grinder",
+  "tags": [
+   "coffee",
+   "home barista"
+  ],
+  "price": 199.99,
+  "rating": 4.6,
+  "reviews": 1145,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Thu Dec 10",
+  "url": "https://www.walmart.com/ip/262127997",
+  "trend": {
+   "us": 21.9498,
+   "ca": 26.1912,
+   "growth": 81.0811
+  }
+ },
+ {
+  "id": "P17",
+  "category": "Cozy Gaming",
+  "name": "Turtle Beach Recon 70 Wired Gaming Headset",
+  "type": "headset",
+  "tags": [
+   "gaming",
+   "console",
+   "pc"
+  ],
+  "price": 39.94,
+  "rating": 4.3,
+  "reviews": 4839,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Wed Dec 09",
+  "url": "https://www.walmart.com/ip/477503960",
+  "trend": {
+   "us": 16.5476,
+   "ca": 18.7421,
+   "growth": 71.5
+  }
+ },
+ {
+  "id": "P18",
+  "category": "Cozy Gaming",
+  "name": "Turtle Beach Stealth 600 Gen 3 Wireless Headset",
+  "type": "headset",
+  "tags": [
+   "gaming",
+   "playstation",
+   "pc"
+  ],
+  "price": 109.0,
+  "rating": 4.5,
+  "reviews": 2686,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Wed Dec 09",
+  "url": "https://www.walmart.com/ip/5113175395",
+  "trend": {
+   "us": 16.5476,
+   "ca": 18.7421,
+   "growth": 71.5
+  }
+ },
+ {
+  "id": "P19",
+  "category": "Cozy Gaming",
+  "name": "PowerA Twin Charging Station for PS5",
+  "type": "charging station",
+  "tags": [
+   "gaming",
+   "playstation"
+  ],
+  "price": 20.37,
+  "rating": 4.7,
+  "reviews": 1026,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Thu Dec 10",
+  "url": "https://www.walmart.com/ip/653979580",
+  "trend": {
+   "us": 0.4428,
+   "ca": 0.4447,
+   "growth": 1200.0
+  }
+ },
+ {
+  "id": "P20",
+  "category": "Cozy Gaming",
+  "name": "RDS Game Traveler Deluxe Case for Nintendo Switch",
+  "type": "console case",
+  "tags": [
+   "gaming",
+   "nintendo switch",
+   "travel"
+  ],
+  "price": 18.88,
+  "rating": 4.8,
+  "reviews": 435,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Thu Dec 10",
+  "url": "https://www.walmart.com/ip/183402329",
+  "trend": {
+   "us": 4.1553,
+   "ca": 4.0025,
+   "growth": 96.7742
+  }
+ },
+ {
+  "id": "P21",
+  "category": "Cozy Gaming",
+  "name": "Razer Basilisk V3 X HyperSpeed Wireless Mouse",
+  "type": "gaming mouse",
+  "tags": [
+   "gaming",
+   "pc"
+  ],
+  "price": 49.98,
+  "rating": 4.5,
+  "reviews": 845,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Wed Dec 09",
+  "url": "https://www.walmart.com/ip/5063980692",
+  "trend": {
+   "us": 14.4414,
+   "ca": 19.8856,
+   "growth": 22.5434
+  }
+ },
+ {
+  "id": "P22",
+  "category": "Cozy Gaming",
+  "name": "Monster 25 ft Smart Sound-Reactive LED Strip",
+  "type": "LED lights",
+  "tags": [
+   "gaming setup",
+   "room decor"
+  ],
+  "price": 19.88,
+  "rating": 4.4,
+  "reviews": 13439,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Wed Dec 09",
+  "url": "https://www.walmart.com/ip/5723551257",
+  "trend": {
+   "us": 5.2515,
+   "ca": 3.2819,
+   "growth": 22.1636
+  }
+ },
+ {
+  "id": "P23",
+  "category": "Cozy Gaming",
+  "name": "Sivio 15 lb Sherpa Weighted Blanket",
+  "type": "weighted blanket",
+  "tags": [
+   "cozy",
+   "sleep",
+   "relaxation"
+  ],
+  "price": 44.99,
+  "rating": 4.6,
+  "reviews": 802,
+  "seller": "Sivio",
+  "inStock": true,
+  "arrives": "Sat Dec 12",
+  "url": "https://www.walmart.com/ip/6706152654",
+  "trend": {
+   "us": 19.1799,
+   "ca": 17.9896,
+   "growth": 109.0235
+  }
+ },
+ {
+  "id": "P24",
+  "category": "Cozy Gaming",
+  "name": "PowerA Duo Charging Station for Xbox",
+  "type": "charging station",
+  "tags": [
+   "gaming",
+   "xbox"
+  ],
+  "price": 27.37,
+  "rating": 4.6,
+  "reviews": 1074,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Thu Dec 10",
+  "url": "https://www.walmart.com/ip/767631207",
+  "trend": {
+   "us": 0.4428,
+   "ca": 0.4447,
+   "growth": 1200.0
+  }
+ },
+ {
+  "id": "P25",
+  "category": "Kids STEM",
+  "name": "Snap Circuits Jr. SC-100 Electronics Kit",
+  "type": "circuits kit",
+  "tags": [
+   "stem",
+   "electronics",
+   "ages 8+"
+  ],
+  "price": 26.99,
+  "rating": 4.5,
+  "reviews": 271,
+  "seller": "Walmart.com",
+  "inStock": false,
+  "arrives": "",
+  "url": "https://www.walmart.com/ip/11679971974",
+  "trend": {
+   "us": 2.2492,
+   "ca": 1.1985,
+   "growth": 37.0629
+  }
+ },
+ {
+  "id": "P26",
+  "category": "Kids STEM",
+  "name": "Snap Circuits Classic SC-300 Electronics Kit",
+  "type": "circuits kit",
+  "tags": [
+   "stem",
+   "electronics",
+   "ages 8+"
+  ],
+  "price": 74.99,
+  "rating": 4.7,
+  "reviews": 135,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Thu Dec 10",
+  "url": "https://www.walmart.com/ip/11037193",
+  "trend": {
+   "us": 2.2492,
+   "ca": 1.1985,
+   "growth": 37.0629
+  }
+ },
+ {
+  "id": "P27",
+  "category": "Kids STEM",
+  "name": "LEGO Classic Medium Creative Brick Box 10696",
+  "type": "building set",
+  "tags": [
+   "stem",
+   "building",
+   "ages 4+"
+  ],
+  "price": 21.42,
+  "rating": 4.7,
+  "reviews": 9742,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Wed Dec 09",
+  "url": "https://www.walmart.com/ip/41004055",
+  "trend": {
+   "us": 2.121,
+   "ca": 1.5194,
+   "growth": 42.7481
+  }
+ },
+ {
+  "id": "P28",
+  "category": "Kids STEM",
+  "name": "LEGO Classic Large Creative Brick Box 10698",
+  "type": "building set",
+  "tags": [
+   "stem",
+   "building",
+   "ages 4+"
+  ],
+  "price": 39.97,
+  "rating": 4.7,
+  "reviews": 3517,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Wed Dec 09",
+  "url": "https://www.walmart.com/ip/40996357",
+  "trend": {
+   "us": 2.121,
+   "ca": 1.5194,
+   "growth": 42.7481
+  }
+ },
+ {
+  "id": "P29",
+  "category": "Kids STEM",
+  "name": "Thames & Kosmos Mega Cyborg Hand Science Kit",
+  "type": "science kit",
+  "tags": [
+   "stem",
+   "engineering",
+   "ages 7+"
+  ],
+  "price": 29.97,
+  "rating": 4.4,
+  "reviews": 1557,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Thu Dec 10",
+  "url": "https://www.walmart.com/ip/800218162",
+  "trend": {
+   "us": 2.2492,
+   "ca": 1.1985,
+   "growth": 37.0629
+  }
+ },
+ {
+  "id": "P30",
+  "category": "Kids STEM",
+  "name": "Learning Resources Botley Coding Robot Kit",
+  "type": "coding robot",
+  "tags": [
+   "stem",
+   "coding",
+   "ages 5+"
+  ],
+  "price": 74.82,
+  "rating": 4.6,
+  "reviews": 386,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Thu Dec 10",
+  "url": "https://www.walmart.com/ip/839190607",
+  "trend": {
+   "us": 0.2984,
+   "ca": 0.2729,
+   "growth": 100.0
+  }
+ },
+ {
+  "id": "P31",
+  "category": "Kids STEM",
+  "name": "National Geographic Glow Crystal Grow Lab",
+  "type": "crystal kit",
+  "tags": [
+   "stem",
+   "chemistry",
+   "ages 8+"
+  ],
+  "price": 14.97,
+  "rating": 4.6,
+  "reviews": 137,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Wed Dec 09",
+  "url": "https://www.walmart.com/ip/665135407",
+  "trend": {
+   "us": 2.2492,
+   "ca": 1.1985,
+   "growth": 37.0629
+  }
+ },
+ {
+  "id": "P32",
+  "category": "Kids STEM",
+  "name": "Educational Insights GeoSafari Talking Microscope",
+  "type": "microscope",
+  "tags": [
+   "stem",
+   "biology",
+   "ages 3+"
+  ],
+  "price": 26.49,
+  "rating": 4.3,
+  "reviews": 316,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Thu Dec 10",
+  "url": "https://www.walmart.com/ip/238162093",
+  "trend": {
+   "us": 0.9301,
+   "ca": 0.5227,
+   "growth": 925.0
+  }
+ },
+ {
+  "id": "P33",
+  "category": "Self-Care & Beauty",
+  "name": "L'ange Le Volume 2-in-1 Hot Air Brush",
+  "type": "hair tool",
+  "tags": [
+   "hair care",
+   "beauty"
+  ],
+  "price": 49.97,
+  "rating": 4.7,
+  "reviews": 60216,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Wed Dec 09",
+  "url": "https://www.walmart.com/ip/2129019427",
+  "trend": {
+   "us": 1.2489,
+   "ca": 0.6965,
+   "growth": 30.9524
+  }
+ },
+ {
+  "id": "P34",
+  "category": "Self-Care & Beauty",
+  "name": "Olay Merry and Bright Body Care Gift Pack",
+  "type": "body care set",
+  "tags": [
+   "skincare",
+   "self-care"
+  ],
+  "price": 30.0,
+  "rating": 4.8,
+  "reviews": 8880,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Wed Dec 09",
+  "url": "https://www.walmart.com/ip/20150262189",
+  "trend": {
+   "us": 0.2157,
+   "ca": 0.3166,
+   "growth": 850.0
+  }
+ },
+ {
+  "id": "P35",
+  "category": "Self-Care & Beauty",
+  "name": "Bubble Skincare 3-Step Hydrating Routine Set",
+  "type": "skincare set",
+  "tags": [
+   "skincare",
+   "self-care"
+  ],
+  "price": 14.97,
+  "rating": 4.6,
+  "reviews": 3494,
+  "seller": "Walmart.com",
+  "inStock": false,
+  "arrives": "",
+  "url": "https://www.walmart.com/ip/396887330",
+  "trend": {
+   "us": 1.0672,
+   "ca": 0.8544,
+   "growth": 615.3846
+  }
+ },
+ {
+  "id": "P36",
+  "category": "Self-Care & Beauty",
+  "name": "Revlon Glimmer Lip Treat Balm + Mask",
+  "type": "lip care",
+  "tags": [
+   "lip care",
+   "beauty"
+  ],
+  "price": 9.97,
+  "rating": 4.5,
+  "reviews": 1415,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Wed Dec 09",
+  "url": "https://www.walmart.com/ip/19198163591",
+  "trend": {
+   "us": 46.0718,
+   "ca": 65.4992,
+   "growth": 39.931
+  }
+ },
+ {
+  "id": "P37",
+  "category": "Self-Care & Beauty",
+  "name": "Miracle Dry Eye Relief Mask, Heat + Massage",
+  "type": "eye mask",
+  "tags": [
+   "relaxation",
+   "self-care",
+   "work from home"
+  ],
+  "price": 19.98,
+  "rating": 4.3,
+  "reviews": 1833,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Thu Dec 10",
+  "url": "https://www.walmart.com/ip/7783007042",
+  "trend": {
+   "us": 0.545,
+   "ca": 0.4115,
+   "growth": 140.0
+  }
+ },
+ {
+  "id": "P38",
+  "category": "Self-Care & Beauty",
+  "name": "Body & Earth 8-Piece Spa Bath Gift Set",
+  "type": "bath set",
+  "tags": [
+   "bath",
+   "relaxation",
+   "self-care"
+  ],
+  "price": 21.54,
+  "rating": 4.6,
+  "reviews": 2235,
+  "seller": "Mao Liu Co., Ltd",
+  "inStock": true,
+  "arrives": "Sat Dec 12",
+  "url": "https://www.walmart.com/ip/567511642",
+  "trend": {
+   "us": 0.4877,
+   "ca": 0.3051,
+   "growth": 1333.3333
+  }
+ },
+ {
+  "id": "P39",
+  "category": "Self-Care & Beauty",
+  "name": "Buttah Skin 3-Piece Dark Spot Skincare Set",
+  "type": "skincare set",
+  "tags": [
+   "skincare",
+   "beauty"
+  ],
+  "price": 55.25,
+  "rating": 4.6,
+  "reviews": 4756,
+  "seller": "Buttah Skin",
+  "inStock": true,
+  "arrives": "Sat Dec 12",
+  "url": "https://www.walmart.com/ip/762308376",
+  "trend": {
+   "us": 1.0672,
+   "ca": 0.8544,
+   "growth": 615.3846
+  }
+ },
+ {
+  "id": "P40",
+  "category": "Fitness & Wellness",
+  "name": "FitRx Deep Tissue Massage Gun",
+  "type": "massage gun",
+  "tags": [
+   "fitness",
+   "recovery"
+  ],
+  "price": 44.84,
+  "rating": 4.4,
+  "reviews": 4159,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Wed Dec 09",
+  "url": "https://www.walmart.com/ip/138375256",
+  "trend": {
+   "us": 9.5049,
+   "ca": 10.9671,
+   "growth": 40.8403
+  }
+ },
+ {
+  "id": "P41",
+  "category": "Fitness & Wellness",
+  "name": "FitRx Mini Pro Massage Gun",
+  "type": "massage gun",
+  "tags": [
+   "fitness",
+   "recovery",
+   "travel"
+  ],
+  "price": 39.97,
+  "rating": 4.6,
+  "reviews": 2801,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Wed Dec 09",
+  "url": "https://www.walmart.com/ip/337484095",
+  "trend": {
+   "us": 9.5049,
+   "ca": 10.9671,
+   "growth": 40.8403
+  }
+ },
+ {
+  "id": "P42",
+  "category": "Fitness & Wellness",
+  "name": "Gaiam Performance 6 mm Yoga Mat",
+  "type": "yoga mat",
+  "tags": [
+   "yoga",
+   "fitness"
+  ],
+  "price": 24.97,
+  "rating": 4.5,
+  "reviews": 978,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Wed Dec 09",
+  "url": "https://www.walmart.com/ip/1067359995",
+  "trend": {
+   "us": 20.507,
+   "ca": 26.7806,
+   "growth": 104.5249
+  }
+ },
+ {
+  "id": "P43",
+  "category": "Fitness & Wellness",
+  "name": "BalanceFrom 1/2 in High-Density Exercise Mat",
+  "type": "yoga mat",
+  "tags": [
+   "yoga",
+   "fitness",
+   "pilates"
+  ],
+  "price": 19.47,
+  "rating": 4.6,
+  "reviews": 2061,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Thu Dec 10",
+  "url": "https://www.walmart.com/ip/525003176",
+  "trend": {
+   "us": 20.507,
+   "ca": 26.7806,
+   "growth": 104.5249
+  }
+ },
+ {
+  "id": "P44",
+  "category": "Fitness & Wellness",
+  "name": "Gaiam Flat Resistance Band Kit",
+  "type": "resistance bands",
+  "tags": [
+   "fitness",
+   "strength",
+   "physical therapy"
+  ],
+  "price": 13.88,
+  "rating": 4.5,
+  "reviews": 457,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Wed Dec 09",
+  "url": "https://www.walmart.com/ip/998983650",
+  "trend": {
+   "us": 4.7978,
+   "ca": 4.3079,
+   "growth": 3.1707
+  }
+ },
+ {
+  "id": "P45",
+  "category": "Fitness & Wellness",
+  "name": "ProsourceFit High-Density Foam Roller",
+  "type": "foam roller",
+  "tags": [
+   "fitness",
+   "recovery"
+  ],
+  "price": 22.99,
+  "rating": 4.8,
+  "reviews": 284,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Thu Dec 10",
+  "url": "https://www.walmart.com/ip/51259598",
+  "trend": {
+   "us": 10.7072,
+   "ca": 10.7816,
+   "growth": 104.329
+  }
+ },
+ {
+  "id": "P46",
+  "category": "Fitness & Wellness",
+  "name": "iHome Smart 14-in-1 Bluetooth Body Scale",
+  "type": "smart scale",
+  "tags": [
+   "fitness",
+   "health tracking"
+  ],
+  "price": 20.97,
+  "rating": 4.6,
+  "reviews": 7699,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Wed Dec 09",
+  "url": "https://www.walmart.com/ip/5197667456",
+  "trend": {
+   "us": 3.1418,
+   "ca": 2.3095,
+   "growth": 2.5926
+  }
+ },
+ {
+  "id": "P47",
+  "category": "Fitness & Wellness",
+  "name": "Google Fitbit Air Fitness Tracker",
+  "type": "fitness tracker",
+  "tags": [
+   "fitness",
+   "health tracking",
+   "running"
+  ],
+  "price": 99.0,
+  "rating": 4.3,
+  "reviews": 845,
+  "seller": "Walmart.com",
+  "inStock": true,
+  "arrives": "Wed Dec 09",
+  "url": "https://www.walmart.com/ip/19696061843",
+  "trend": {
+   "us": 11.0501,
+   "ca": 9.7456,
+   "growth": 55.9809
+  }
+ }
+]

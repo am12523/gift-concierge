@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-page text-ink antialiased; }
+  h1, h2 { @apply font-display; }
+}
+
+@layer components {
+  .card { @apply rounded-2xl border border-line bg-white p-4; }
+  .btn { @apply inline-flex items-center justify-center gap-1.5 rounded-full bg-brand px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-dark disabled:opacity-40; }
+  .btn-quiet { @apply inline-flex items-center justify-center gap-1.5 rounded-full border border-line bg-white px-4 py-2 text-xs font-semibold text-soft hover:border-brand; }
+  .chip { @apply inline-flex items-center gap-1 rounded-full border border-brand/20 bg-tint px-3 py-1 text-xs font-semibold text-brand; }
+  .chip-on { @apply border-brand bg-brand text-white; }
+  .link { @apply text-xs font-semibold text-brand underline underline-offset-2; }
+  .hint { @apply text-xs leading-relaxed text-soft; }
+  .input { @apply min-w-0 flex-1 rounded-full border border-line bg-page/60 px-3.5 py-2 text-xs focus:border-brand focus:bg-white focus:outline-none; }
+  .icon { @apply h-4 w-4 shrink-0; }
+}
